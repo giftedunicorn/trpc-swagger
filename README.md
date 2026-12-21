@@ -3,7 +3,7 @@
 <div align="center">
   <h1>trpc-swagger</h1>
   <a href="https://www.npmjs.com/package/trpc-swagger"><img src="https://img.shields.io/npm/v/trpc-swagger.svg?style=flat&color=brightgreen" target="_blank" /></a>
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-black" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MITNC--1.0-black" /></a>
   <a href="https://trpc.io/discord" target="_blank"><img src="https://img.shields.io/badge/chat-discord-blue.svg" /></a>
   <br />
   <hr />
@@ -434,4 +434,4 @@ _Still using tRPC v9? See our [`.interop()`](examples/with-interop) example._
 
 ## License
 
-Distributed under the MIT License. See LICENSE for more information.
+Original contributions by giftedunicorn use [MITNC-1.0](LICENSE). The upstream code retains its MIT license.
